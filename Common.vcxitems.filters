@@ -25,6 +25,9 @@
     <Filter Include="Resources\Icons">
       <UniqueIdentifier>{5cc82cdf-214b-4244-8b26-0a3a8dfb403a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{3107b00e-8879-48c2-b428-ddb3a4381a2c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="$(MSBuildThisFileDirectory)Collections\Log.h">
@@ -92,6 +95,12 @@
     </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Strings\String.h">
       <Filter>Resources\Strings</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Math\Average.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)Math\LinearHelper.h">
+      <Filter>Math</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

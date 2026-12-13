@@ -27,6 +27,8 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)FloatVariable.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)GuidVariable.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)IntegerVariable.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Math\Average.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)Math\LinearHelper.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Icons\Icon.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Strings\Bool.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Strings\Days.h" />
