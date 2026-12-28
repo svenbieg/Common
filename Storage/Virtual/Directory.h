@@ -83,7 +83,7 @@ public:
 	// Common
 	BOOL Find(Handle<String> Name) { return m_It.find(Name); }
 	BOOL First() { return m_It.set_position(0); }
-	Handle<Object> GetCurrent()const override { return m_It->get_value(); }
+	Handle<Object> GetCurrent()const override { return m_It.get_value(); }
 	UINT GetPosition()const { return m_It.get_position(); }
 	BOOL HasCurrent()const override { return m_It.has_current(); }
 	BOOL MoveNext()override { return m_It.move_next(); }
